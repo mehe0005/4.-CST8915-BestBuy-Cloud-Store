@@ -222,7 +222,7 @@ Issues addressed during development:
 
 ## Demo Video
 
-[Insert YouTube demo video link here.]
+(https://youtu.be/3VSUMhRtwPI)
 
 ## AI Disclosure
 
